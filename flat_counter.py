@@ -5,5 +5,5 @@ floors_per_entrance = FLATS_PER_ENTRANCE / FLATS_PER_FLOOR
 number_of_flats = NUMBER_OF_ENTRANCES * FLATS_PER_ENTRANCE
 flat = int(input(f'Введите номер квартиры от 1 до {number_of_flats}: '))
 entrance = flat // FLATS_PER_ENTRANCE + 1
-floor = (flat % floors_per_entrance) // FLATS_PER_FLOOR + 1
+floor = int((flat % floors_per_entrance) // FLATS_PER_FLOOR + 1)
 print(f'Квартира №{flat} расположена в подъезде №{entrance} на {floor} этаже.')
